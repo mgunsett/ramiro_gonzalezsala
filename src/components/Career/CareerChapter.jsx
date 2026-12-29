@@ -3,6 +3,7 @@ import { Box, Flex, Grid, Text, Image } from '@chakra-ui/react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import CareerCompact from './CareerCompact'
+import TeamNumbers from './TeamNumbers'
 import { TXT, Segs, SubTitle, Diamond, StarCard, ChapterPhoto } from './careerParts'
 import { useT } from '../../i18n/LanguageContext'
 import { PAGE_PX } from '../../styles/layout'
@@ -263,6 +264,9 @@ export default function CareerChapter({ club }) {
             )}
           </Grid>
         )}
+
+        {/* Números del equipo desde que asumió (panel) */}
+        {club.liveStats && <TeamNumbers accent={accent} subTitleProps={subTitleFit} />}
 
         {/* Rendimiento y formación */}
         {results && (

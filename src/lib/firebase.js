@@ -30,6 +30,11 @@ export function playerMatchDoc(slot) {
   return doc(db, 'players', PLAYER_SLUG, 'matches', slot)
 }
 
+// Números del DT con su equipo ('coach'): los carga el panel, la landing solo los lee
+export function playerStatsDoc(id) {
+  return doc(db, 'players', PLAYER_SLUG, 'stats', id)
+}
+
 // Publicaciones de Instagram cargadas a mano desde /admin
 // Firestore: players/{slug}/instagram/{id} · Storage: players/{slug}/instagram/{archivo}
 export function playerInstagramCol() {
