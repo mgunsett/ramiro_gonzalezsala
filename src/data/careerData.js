@@ -12,6 +12,7 @@ import catPhoto1 from '@assets/cat/ramiro_cat_1.webp'
 
 const cat = {
   id: 'cat',
+  liveStats: true, // muestra «Números del equipo» (stats/coach, lo carga el panel)
   accent: '#4CB8F2', // celeste Atlético Tucumán
   titleOutline: 'CLUB ATLÉTICO',
   titleSolid: 'TUCUMÁN',
